@@ -1,6 +1,6 @@
-# 香港天氣卡通手機網站
+# 香港天氣手機網站
 
-單一檔案（`index.html`）嘅香港天氣同交通網站，卡通風格、為手機而設計，支援淺色／深色模式及 PWA 加至主畫面。
+採用 Liquid Glass 美化版嘅香港天氣同交通網站，為手機而設計，支援淺色／深色模式及 PWA 加至主畫面。
 
 ## 功能一覽
 - **出門分頁**：所選地區即時氣溫與過去一小時雨量、綜合出門注意提示、你區相關交通消息與隧道行車時間、今日天氣概況。
@@ -28,7 +28,7 @@
 - 城巴實時到站（`rt.data.gov.hk/v2/transport/citybus/...`）
 
 ## 使用方法
-下載或 clone 本 repo，用瀏覽器（Chrome／Safari／Edge）直接開啟 `index.html` 即可，毋須安裝任何套件。
+用瀏覽器開啟 [香港天氣網站](https://kobo046.github.io/hk-weather/)，毋須安裝任何套件。
 
 ## 備註
 本 repo 為公開 repo，網站經 GitHub Pages 發佈：https://kobo046.github.io/hk-weather/
